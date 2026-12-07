@@ -40,8 +40,7 @@ Davi Carneiro is the Founder of inovaHealth, a healthtech company building AI-fo
 |:---|:---|:---|
 | 2024 - atual | Founder | inovaHealth |
 | 2025 - atual | Professor Universitário | UNIPÊ |
-| 2024 - 2026 | Account Manager & Project Director | Curio Digital |
-| 2023 - 2024 | Project Manager | Curio Digital |
+| 2023 - 2026 | Account Manager & Customer Success Manager | Curio Digital |
 | 2022 - 2023 | Estagiário em Inovação Tecnológica | Justiça Federal na Paraíba |
 | 2023 | Estagiário em Gestão de Projetos | Media4ALL |
 
