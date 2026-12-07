@@ -29,8 +29,8 @@ Davi Carneiro is the Founder of inovaHealth, a healthtech company building AI-fo
 | **TCLEasy** | Termos de consentimento (TCLE) e assentimento (TALE) para pesquisa com seres humanos, com registro eletrônico verificável por QR code. PWA em Expo, Supabase e Cloudflare. |
 | **Epi-Digi** | Software B2B que apoia iniciativa da Colgate-Palmolive em 30+ municípios e 200 mil pessoas. Liderança de equipe de 5 pessoas. |
 | **FluorCheck** | Produto SaaS com IA que detecta padrões de escovação e entrega orientações personalizadas. Liderança de equipe de 6 pessoas. |
-| **introducing.news** | Newsletter em português com curadoria de novidades de tecnologia. Astro, Keystatic, Netlify e Resend. |
 | **um-minuto-app** | App mobile do jogo "Um Minuto": um tema, 1 minuto para pensar e 1 minuto para falar. React Native, Expo e Supabase. |
+| **[Mistral Vibe](https://www.raycast.com/carneiro/mistral-vibe)** | Extensão para o Raycast que leva os modelos do plano Mistral (Mistral Large, Medium, GLM e DeepSeek) ao AI Chat, Quick AI e AI Commands. TypeScript e Raycast API. |
 
 ---
 
